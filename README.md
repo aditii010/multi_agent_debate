@@ -31,3 +31,8 @@ python run_debate.py
 
 Enter a question and the number of rounds (default 2), then use the sample business context or type your own
 documents one per line.
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
